@@ -1,4 +1,4 @@
 ## Welcome to the Micro OS wiki!
-[Installation](github.com/asherevan/microOS/wiki/installation)
+[Installation](https://github.com/asherevan/microOS/wiki/installation)
 
-[Assembly](github.com/asherevan/microOS/wiki/assembly)
+[Assembly](https://github.com/asherevan/microOS/wiki/assembly)
