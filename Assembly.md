@@ -20,5 +20,28 @@ Here are all the pins and what they go to:
 
 **Screen:**
 
+GND - GND<br>
+VCC - 22<br>
+SCL - 14<br>
+SDA - 13<br>
+RES - 27<br>
+DC  - 26<br>
 
-I do not have fritzing, so I have done my best and [hand drawn a diagram](https://github.com/asherevan/microOS/circut.pdf).
+**SD Reader:**
+
+GND - GND<br>
+VCC - 3V3<br>
+MISO- 19<br>
+MOSI- 23<br>
+SCK - 18<br>
+CS  - 5<br>
+
+**Joystick:**
+
+SW  - 32<br>
+VRy - 39<br>
+VRx - 36<br>
+5V+ - 3V3<br>
+GND - GND<br>
+
+As I do not have fritzing, if you want a diagram, I have done my best and [hand drawn one](https://github.com/asherevan/microOS/blob/main/Circut.pdf). But if you would like to create one, please do!
