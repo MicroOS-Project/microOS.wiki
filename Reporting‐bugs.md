@@ -1,1 +1,1 @@
-If you find a bug (It crashes or something looks a little strange) then you can email me at crazyforbots@gmail.com along with the log file in the .log directory (if you have a SD card) and I will try to fix it as soon as I can.
+If you find a bug (It crashes or something looks a little strange) then you can email me at crazyforbots@gmail.com and I will try to fix it as soon as I can.
