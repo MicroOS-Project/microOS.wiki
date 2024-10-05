@@ -1,1 +1,1 @@
-If you find a bug (It crashes or something looks a little strange) then you can email me at crazyforbots@gmail.com and I will try to fix it as soon as I can.
+If you find a bug (It crashes or something looks a little strange) then you can create a new GitHub issue or GitHub discussion and I will try to fix it as soon as I can.
